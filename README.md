@@ -13,6 +13,6 @@ Ten years on restaurant floors in Hudson County before I wrote my first line of 
 I founded arugami and NorthJersey.live, and nobody can pay to be picked, ranked, or placed in NorthJersey.live. Local businesses hire arugami to keep their websites and listings alive, and some appear in the neighborhood (including my family's La Isla in Hoboken).
 
 ## Notes
-Most of my production repos stay private while we ship to local owners. When a small tool we built for our own checks stands cleanly on its own (like [share-card-guard](https://github.com/jordagami/share-card-guard), which runs local OCR on OG share cards, checks EXIF GPS, scans anchor patterns, and verifies reciprocal `Person` / `Organization` JSON-LD), it lands here under MIT.
+Most of my production repos stay private while we ship to local owners. Everything public lives at [jordanperez.live](https://jordanperez.live/).
 
 Write me: `jordan@arugami.com`
